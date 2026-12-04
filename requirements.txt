@@ -1,0 +1,10 @@
+streamlit
+geopandas
+rasterio
+contextily
+matplotlib
+numpy
+pandas
+pyproj
+shapely
+openpyxl
